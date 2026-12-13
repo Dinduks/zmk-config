@@ -130,9 +130,9 @@
 
 		raise_layer {
 			bindings = <
-	&trans &kp EXCL &kp AT &td_hl &td_dl &td_pl  &td_cr &td_arp &td_ar &td_um &td_pe  &kp F12
-  &trans &kp N1   &kp N2 &kp N3 &kp N4 &kp N5  &kp N6 &kp N7  &kp N8 &kp N9 &kp N0  &kp F11
-  &trans &kp F1   &kp F2 &kp F3 &kp F4 &kp F5  &kp F6 &kp F7  &kp F8 &kp F9 &kp F10 &trans
+	&trans &kp EXCL &kp AT &td_hl &td_dl &td_pl  &td_cr &td_arp &td_ar &td_um &td_pe  &trans
+  &trans &kp N1   &kp N2 &kp N3 &kp N4 &kp N5  &kp N6 &kp N7  &kp N8 &kp N9 &kp N0  &kp F12
+  &trans &kp F1   &kp F2 &kp F3 &kp F4 &kp F5  &trans &trans &trans &trans  &kp F6 &kp F7  &kp F8 &kp F9 &kp F10 &kp F11
   &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans
 			>;
 		};
