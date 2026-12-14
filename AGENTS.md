@@ -25,6 +25,9 @@ He also has a **Kyria v1** (wired, QMK, keymap in his qmk_firmware checkout at `
 ## Building and flashing
 
 - GitHub Actions builds with ZMK `main`. Local builds have been pinned to an older ZMK commit to match the installed Zephyr SDK, so the two can differ.
+- If `zephyr/` is missing, restore it without moving ZMK: temporarily set `revision:` in `config/west.yml` to the commit `zmk/` is on, run `west update --narrow -o=--depth=1`, then put `west.yml` back. Don't use `--fetch-opt=--filter=tree:0`: a dropped connection leaves a checkout that fetches files one at a time.
+- Build with `west build -p -s zmk/app -d build/<left|right> -b nice_nano_v2 -- -DSHIELD=kyria_rev2_<left|right> -DZMK_CONFIG=<repo>/config -DZephyr_DIR=<repo>/zephyr/share/zephyr-package/cmake`. Without `Zephyr_DIR`, CMake can't find Zephyr.
 - Flash by copying `zmk.uf2` onto the `NICENANO` drive (double-tap reset). A copy error at the end is normal: the board reboots mid-copy. Both halves mount under the same name, so flash left first, then right.
+- A script that waits for the drive can't tell which half mounted. Flash one half per request and say which half to reset each time.
 - If double-tapping reset doesn't bring up the drive, keep waiting for it rather than asking for another try: it can take a minute or more to appear.
 - If the right half stops working after a flash and pressing both resets at once doesn't help, flash the `settings_reset` shield to both halves, then the normal firmware. This also clears the Bluetooth pairing with the Mac.
