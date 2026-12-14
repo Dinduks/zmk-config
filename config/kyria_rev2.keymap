@@ -106,12 +106,12 @@
 			sensor-bindings = <&inc_dec_kp N0 N0 &inc_dec_kp C_PREV C_NEXT>;
 		};
 
-		// Colemak letters sent by the keyboard itself: set the Mac to U.S. input while it's on.
+		// Colemak-DH letters sent by the keyboard itself: set the Mac to U.S. input while it's on.
 		colemak_layer {
 			bindings = <
-	&kp TAB       &kp Q &kp W &kp F &kp P &kp G                                                &kp J &kp L  &kp U     &kp Y   &td_sc   &td_bg
-	&mt LCTRL ESC &kp A &kp R &kp S &kp T &kp D                                                &kp H &kp N  &kp E     &kp I   &kp O    &kp SQT
-	&caps_word    &kp Z &kp X &kp C &kp V &kp B &kp LC(LEFT) &kp LC(RIGHT)  &to GAMING &trans     &kp K &kp M  &kp COMMA &kp DOT &kp FSLH &mt RSHFT CAPS
+	&kp TAB       &kp Q &kp W &kp F &kp P &kp B                                                &kp J &kp L  &kp U     &kp Y   &td_sc   &td_bg
+	&mt LCTRL ESC &kp A &kp R &kp S &kp T &kp G                                                &kp M &kp N  &kp E     &kp I   &kp O    &kp SQT
+	&caps_word    &kp Z &kp X &kp C &kp D &kp V &kp LC(LEFT) &kp LC(RIGHT)  &to GAMING &trans     &kp K &kp H  &kp COMMA &kp DOT &kp FSLH &mt RSHFT CAPS
 	       &kp LALT &kp LGUI &lt LOWER RET &kp LSHFT  &trans                  &trans &kp RSHFT &lt RAISE SPACE &kp BSPC &kp C_PLAY_PAUSE
 			>;
 
